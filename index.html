@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>llm-factor-backup</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; color: #1f2328; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { color: #59636e; margin-top: 0; }
+  a { color: #0969da; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #d1d9e0; color: #59636e; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>llm-factor-backup</h1>
+<p class="sub">A personal backup tool for one person's own Google Drive.</p>
+
+<p>llm-factor-backup is a private, single-user tool. It is used by its owner to keep encrypted backup copies of their
+own files in their own Google Drive. It is not a product or a public service, and it is not offered to anyone
+else.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Encrypts backup files on the owner's own computer, before anything is uploaded.</li>
+  <li>Uploads those encrypted files to a single folder in the owner's Google Drive.</li>
+  <li>Deletes its own old backup files from that folder after a set number of days.</li>
+  <li>Downloads its own backup files again when the owner restores or tests a backup.</li>
+</ul>
+
+<h2>Access to Google Drive</h2>
+<p>It uses the most limited Google Drive permission available, <code>drive.file</code>: it can only see and
+change files that it created itself. It cannot see, read or change any other file in the owner's Drive.</p>
+
+<p>How information is handled: <a href="privacy.html">Privacy policy</a>.</p>
+
+<footer>Contact: alan.jc.tang@gmail.com</footer>
+</body>
+</html>
